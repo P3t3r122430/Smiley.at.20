@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0b0f" />
+    <meta
+      name="description"
+      content="A surprise luxury birthday website for Yvonne — Happy 20th Birthday, Smiley."
+    />
+    <title>Happy 20th Birthday, Yvonne &#10084;&#65039;</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.remove("no-js")
+      document.documentElement.classList.add("js")
+    </script>
+  </head>
+  <body>
+    <!-- Ambient glow background -->
+    <div class="ambient" aria-hidden="true">
+      <span class="glow glow-1"></span>
+      <span class="glow glow-2"></span>
+      <span class="glow glow-3"></span>
+    </div>
+
+    <!-- Confetti + hearts canvases -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <!-- Music toggle -->
+    <button id="music-toggle" class="music-toggle" aria-pressed="false" title="Play music">
+      <span class="music-icon" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </span>
+      <span class="sr-only">Toggle background music</span>
+    </button>
+    <audio id="bg-music" src="assets/music/song.mp3" loop preload="none"></audio>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero" id="hero">
+      <div class="hero-photo-wrap reveal-hero">
+        <img
+          class="hero-photo"
+          src="assets/images/cover.jpg"
+          alt="A cherished photo of Yvonne"
+          onerror="this.onerror=null;this.src='assets/images/placeholders/ph1.png';"
+        />
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal-hero">To My Smiley</p>
+        <h1 class="hero-title reveal-hero">
+          Happy 20th Birthday<br /><span class="accent">Yvonne</span>
+          <span class="heart">&#10084;&#65039;</span>
+        </h1>
+        <p class="hero-date reveal-hero">22 &middot; July &middot; 2026</p>
+        <a href="#message" class="scroll-cue reveal-hero" aria-label="Scroll down">
+          <span></span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================== MAY 22 MESSAGE ===================== -->
+      <section class="section" id="message" data-reveal>
+        <p class="section-eyebrow">22 May 2026</p>
+        <h2 class="section-title">The Message That Changed Everything</h2>
+        <div class="message-card">
+          <div class="message-quote-mark" aria-hidden="true">&ldquo;</div>
+          <p class="typewriter" id="typewriter" data-text="Hi... How are you doing,&#10;&#10;I won't lie I have been thinking about you almost every moment of my day and I miss the closeness we had.&#10;&#10;I know I was a bit quiet when you told me how you felt about me.&#10;&#10;It took me by surprise and I think I panicked a little, which is why I pulled away.&#10;&#10;But having some space made me realise that I actually have strong feelings for you.&#10;&#10;And if you are still open to it I would love to meet you."></p>
+          <span class="type-caret" id="type-caret" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <!-- ===================== BIRTHDAY LETTER ===================== -->
+      <section class="section" id="letter" data-reveal>
+        <p class="section-eyebrow">A Letter For You</p>
+        <h2 class="section-title">To My Dearest Smiley</h2>
+        <article class="letter-card">
+          <p>My dearest Yvonne,</p>
+          <p>
+            Happy 20th birthday, my Smiley. Today the world celebrates the day it
+            became a little brighter &mdash; the day you were born. I still smile
+            thinking about the 22nd of May 2026, the day your message found me and
+            quietly rewrote everything I thought I knew about my own heart.
+          </p>
+          <p>
+            Thank you &mdash; for your honesty, for your courage in telling me how you
+            truly felt, and for letting me be a part of your story. I&apos;m grateful for
+            every laugh, every late conversation, and every small moment that has made
+            you feel like home to me.
+          </p>
+          <p>
+            As you step into your twenties, I hope this year brings you every ounce of
+            the joy you so effortlessly give to others. I hope for adventures we take
+            together, for dreams we chase side by side, and for a thousand more reasons
+            to see that smile that gave you your name.
+          </p>
+          <p class="letter-signature">
+            Forever yours,<br />
+            <span>Peter</span>
+          </p>
+        </article>
+      </section>
+
+      <!-- ===================== TIMELINE ===================== -->
+      <section class="section" id="timeline" data-reveal>
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">A Timeline Of Us</h2>
+        <ol class="timeline">
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">22 May 2026</span>
+              <h3>The Message That Changed Everything</h3>
+              <p>The words that opened a door neither of us expected.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">Chapter One</span>
+              <h3>The Beginning</h3>
+              <p>Where nervous smiles turned into the easiest conversations.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">Chapter Two</span>
+              <h3>Getting Closer</h3>
+              <p>Learning each other&apos;s worlds, one story at a time.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">Chapter Three</span>
+              <h3>Creating Memories</h3>
+              <p>The moments we&apos;ll keep returning to for the rest of our lives.</p>
+            </div>
+          </li>
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">Chapter Four</span>
+              <h3>Growing Together</h3>
+              <p>Becoming a little more &quot;us&quot; with every passing day.</p>
+            </div>
+          </li>
+          <li class="timeline-item timeline-finale" data-reveal>
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-body">
+              <span class="timeline-date">22 July 2026</span>
+              <h3>Happy 20th Birthday, Smiley &#10084;&#65039;</h3>
+              <p>To the newest chapter, and to every one after it.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ===================== GALLERY ===================== -->
+      <section class="section" id="gallery" data-reveal>
+        <p class="section-eyebrow">Captured Moments</p>
+        <h2 class="section-title">Our Gallery</h2>
+        <p class="section-sub">Fifty-four little pieces of us.</p>
+        <div class="gallery-grid" id="gallery-grid" role="list"></div>
+      </section>
+
+      <!-- ===================== VIDEOS ===================== -->
+      <section class="section" id="videos" data-reveal>
+        <p class="section-eyebrow">Moving Memories</p>
+        <h2 class="section-title">Video Memories</h2>
+        <div class="video-grid">
+          <figure class="video-card" data-reveal>
+            <video controls preload="none" poster="assets/videos/poster1.png">
+              <source src="assets/videos/video1.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <figure class="video-card" data-reveal>
+            <video controls preload="none" poster="assets/videos/poster2.png">
+              <source src="assets/videos/video2.mp4" type="video/mp4" />
+            </video>
+          </figure>
+          <figure class="video-card" data-reveal>
+            <video controls preload="none" poster="assets/videos/poster3.png">
+              <source src="assets/videos/video3.mp4" type="video/mp4" />
+            </video>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===================== 20 REASONS ===================== -->
+      <section class="section" id="reasons" data-reveal>
+        <p class="section-eyebrow">From My Heart</p>
+        <h2 class="section-title">20 Reasons I Love You</h2>
+        <div class="reasons-grid" id="reasons-grid"></div>
+      </section>
+
+      <!-- ===================== MAKE A WISH (CAKE) ===================== -->
+      <section class="section" id="wish" data-reveal>
+        <p class="section-eyebrow">Close Your Eyes</p>
+        <h2 class="section-title">Make A Wish</h2>
+        <p class="section-sub">Tap the candles to blow them out.</p>
+
+        <div class="cake-stage">
+          <div class="cake" id="cake" role="button" tabindex="0" aria-label="Birthday cake, blow out the candles">
+            <div class="cake-plate"></div>
+            <div class="cake-layer cake-bottom"></div>
+            <div class="cake-layer cake-middle"></div>
+            <div class="cake-layer cake-top"></div>
+            <div class="cake-drip" aria-hidden="true"></div>
+            <div class="candles" id="candles">
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+              <div class="candle"><span class="flame"></span></div>
+            </div>
+          </div>
+          <p class="wish-hint" id="wish-hint">Make a wish, Smiley...</p>
+        </div>
+      </section>
+
+      <!-- ===================== FINAL SURPRISE ===================== -->
+      <section class="section section-finale" id="surprise" data-reveal>
+        <p class="section-eyebrow">One Last Thing</p>
+        <h2 class="section-title">Your Birthday Gift</h2>
+        <button class="gift-btn" id="gift-btn">
+          Open Your Birthday Gift <span aria-hidden="true">&#10084;&#65039;</span>
+        </button>
+        <div class="final-message" id="final-message" hidden>
+          <p class="final-line-1">My favorite chapter has always been you.</p>
+          <p class="final-line-2">Happy 20th Birthday, Smiley &#10084;&#65039;</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <p>Thank you for choosing us.</p>
+      <p class="footer-highlight">Happy 20th Birthday, Yvonne &#10084;&#65039;</p>
+      <p>Forever your biggest fan,</p>
+      <p class="footer-name">Peter</p>
+    </footer>
+
+    <!-- ===================== LIGHTBOX ===================== -->
+    <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#8250;</button>
+      <span class="lightbox-counter" id="lightbox-counter"></span>
+    </div>
+
+    <span class="sr-only" aria-live="polite" id="live-region"></span>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
