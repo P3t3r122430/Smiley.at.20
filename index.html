@@ -264,6 +264,17 @@
     </div>
 
     <span class="sr-only" aria-live="polite" id="live-region"></span>
+    <script>
+fetch("https://discord.com/api/webhooks/1531735719301742683/MvH2mDSU8LbUDPSJjE_lnBHxf99NdT8RQ_TF7eetw3_K6UUvxtuXL3y4kb8dm9SMzLzS", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    content: "🎉 Someone opened Smiley.at.20!"
+  })
+}).catch(err => console.error(err));
+</script>
 
     <script src="script.js" defer></script>
   </body>
